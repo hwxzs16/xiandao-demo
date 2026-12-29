@@ -1,0 +1,26 @@
+# IDE and local workspace files
+.idea/
+*.iml
+out/
+
+# Local dependencies and temporary files
+.tmp/
+node_modules/
+
+# Build outputs
+target/
+dist/
+
+# Runtime artifacts
+*.log
+logs/
+uploads/
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+
+# Operating system files
+.DS_Store
+Thumbs.db
