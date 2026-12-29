@@ -1,5 +1,6 @@
 # IDE and local workspace files
 .idea/
+.vscode/
 *.iml
 out/
 
